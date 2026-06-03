@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://juniper-alibi-49d.notion.site/EMPLOYEE-BOOK-2bf2e86892cd807aa0d8d23cc59cde52",
+      "permanent": false
+    }
+  ]
+}
